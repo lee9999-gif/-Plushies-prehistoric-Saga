@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Plushie Shop</title>
+</head>
+
+<body style="margin:0; font-family:Arial, sans-serif; background:#fafafa;">
+
+    <!-- Header -->
+    <div style="
+        position:sticky;
+        top:0;
+        background:white;
+        padding:15px 20px;
+        border-bottom:1px solid #ddd;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        z-index:10;
+    ">
+        <div style="font-size:22px; font-weight:bold;">My Plushies</div>
+
+        <input type="text" placeholder="Search plushies..." style="
+                padding:8px 12px;
+                width:300px;
+                border:1px solid #ccc;
+                border-radius:20px;
+                font-size:14px;
+            ">
+    </div>
+
+    <!-- Tags / Filters Row -->
+    <div style="
+        display:flex; 
+        gap:10px; 
+        padding:15px;
+        overflow-x:auto;
+        white-space:nowrap;
+        background:white;
+        border-bottom:1px solid #eee;
+    ">
+        <div style="
+            padding:8px 14px;
+            background:#e8f0fe;
+            color:#1a73e8;
+            border-radius:20px;
+            font-size:14px;
+            cursor:pointer;
+            display:inline-block;
+        ">Popular</div>
+
+        <div style="
+            padding:8px 14px;
+            background:#fde7e7;
+            color:#d93025;
+            border-radius:20px;
+            font-size:14px;
+            cursor:pointer;
+            display:inline-block;
+        ">New</div>
+
+        <div style="
+            padding:8px 14px;
+            background:#e7f8ec;
+            color:#34a853;
+            border-radius:20px;
+            font-size:14px;
+            cursor:pointer;
+            display:inline-block;
+        ">Cute</div>
+
+        <div style="
+            padding:8px 14px;
+            background:#fff3cd;
+            color:#b58900;
+            border-radius:20px;
+            font-size:14px;
+            cursor:pointer;
+            display:inline-block;
+        ">Animals</div>
+    </div>
+
+    <!-- Masonry Grid -->
+    <div style="
+        column-count:4;
+        column-gap:15px;
+        padding:15px;
+    ">
+        <!-- Plushie Card -->
+        <div style="
+            break-inside:avoid; 
+            margin-bottom:15px; 
+            background:white; 
+            border-radius:12px; 
+            overflow:hidden;
+            border:1px solid #ddd;
+        ">
+            <img src="https://placekitten.com/500/500" style="width:100%; display:block;">
+            <div style="padding:12px;">
+                <div style="font-weight:bold; font-size:16px;">Kitty Plush</div>
+                <div style="margin:6px 0; color:#555;">$19.99</div>
+                <button style="
+                    width:100%;
+                    padding:8px;
+                    border:none;
+                    background:#ff6f61;
+                    color:white;
+                    border-radius:6px;
+                    cursor:pointer;
+                    font-size:14px;
+                ">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Repeat Cards -->
+        <div style="
+            break-inside:avoid; 
+            margin-bottom:15px; 
+            background:white; 
+            border-radius:12px; 
+            overflow:hidden;
+            border:1px solid #ddd;
+        ">
+            <img src="https://placebear.com/500/600" style="width:100%; display:block;">
+            <div style="padding:12px;">
+                <div style="font-weight:bold; font-size:16px;">Bear Plush</div>
+                <div style="margin:6px 0; color:#555;">$24.99</div>
+                <button style="
+                    width:100%;
+                    padding:8px;
+                    border:none;
+                    background:#ff6f61;
+                    color:white;
+                    border-radius:6px;
+                    cursor:pointer;
+                    font-size:14px;
+                ">Add to Cart</button>
+            </div>
+        </div>
+
+        <div style="
+            break-inside:avoid; 
+            margin-bottom:15px; 
+            background:white; 
+            border-radius:12px; 
+            overflow:hidden;
+            border:1px solid #ddd;
+        ">
+            <img src="https://placekitten.com/450/550" style="width:100%; display:block;">
+            <div style="padding:12px;">
+                <div style="font-weight:bold; font-size:16px;">Bunny Plush</div>
+                <div style="margin:6px 0; color:#555;">$14.99</div>
+                <button style="
+                    width:100%;
+                    padding:8px;
+                    border:none;
+                    background:#ff6f61;
+                    color:white;
+                    border-radius:6px;
+                    cursor:pointer;
+                    font-size:14px;
+                ">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Add as many plush cards as you want -->
+    </div>
+
+</body>
+
+</html>
